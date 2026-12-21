@@ -1,4 +1,4 @@
-## QuadPrior++: Multi-dimension Augmented Physical Prior for Zero-Reference Illumination Enhancement [**TPAMI'25**]
+## QuadPrior++: Multi-dimension Augmented Physical Prior for Zero-Reference Illumination Enhancement [**TPAMI'26**]
 Author: [Haofeng Huang*](https://huangerbai.github.io/), [Yifan Li*](https://lyf1212.github.io/), [Wenjing Wang](https://daooshee.github.io/website/), [Wenhan Yang](https://flyywh.github.io/), [Ling-Yu Duan](https://scholar.google.com/citations?user=hsXZOgIAAAAJ&hl=en), and [Jiaying Liu](http://39.96.165.147/people/liujiaying.html).
 <div align="center">
 <img src="./logo_final.png" alt="logo" width="50%">
