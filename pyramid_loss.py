@@ -103,7 +103,7 @@ class PyLap(torch.nn.Module):
             return restorer_x
 
 class pyramid_loss:
-    def __init__(self, pyramid_level=5, details_layers=[0,1], loss_type='l1', details_weight=1):
+    def __init__(self, pyramid_level=5, details_layers=[0,1], loss_type='l2', details_weight=1):
         self.pyramid_level = pyramid_level
         self.pyramid = PyLap(pyramid_level)
         self.details_layers = details_layers
