@@ -58,6 +58,7 @@ class lowlight_loader(data.Dataset):
 			with open('../distill_data_brisque.json', 'r') as f:
 				dic = json.load(f)
 			self.normallight_list = [i[0] for i in dic][-200:]
+			self.lowlight_list = []
 			for img_path in self.normallight_list:
 				low_img_name = img_path.split('/')[-1] if 'LSRW' not in img_path else img_path.split('/')[-1].replace('png', 'jpg')
 				self.lowlight_list.append(os.path.join('/mnt/netdisk/liyf/Low_Light_Datasets/train/{}/low'.format(img_path.split('/')[-2]), low_img_name))
