@@ -257,10 +257,10 @@ class SFT_layers(nn.Module):
 
         # make sure SFT_layers have minimal impact during the start of training.
         for i in range(downsample_times):
-            nn.init.zeros_(self.shift_convs[i].weight.data)
-            self.shift_convs[i].bias.data.fill_(0)
             nn.init.orthogonal_(self.scale_convs[i].weight.data)
             self.scale_convs[i].bias.data.fill_(0)
+        nn.init.zeros_(self.shift_convs[-1].weight)
+        nn.init.zeros_(self.shift_convs[-1].bias)
 
     def forward(self, prior):
         scale, shift = self.scale_convs(prior), self.shift_convs(prior)
