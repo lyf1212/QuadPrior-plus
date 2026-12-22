@@ -119,7 +119,7 @@ def train(config):
                     # prior_lowlight = prior_lowlight[:,0:1,...].repeat(1,6,1,1)
                     # prior_lowlight = prior_lowlight[:,1:2,...].repeat(1,6,1,1)
                     # prior_lowlight = prior_lowlight[:,5:,...].repeat(1,6,1,1)
-                    prior_lowlight = torch.cat([prior_lowlight[:,2:5,...], prior_lowlight[:,2:5,...]], dim=1)
+                    # prior_lowlight = torch.cat([prior_lowlight[:,2:5,...], prior_lowlight[:,2:5,...]], dim=1)
                     # print(prior_lowlight.shape)
                             
                 enhanced_image = DCE_net(img_lowlight, prior_lowlight) if config.use_quadprior_sft else DCE_net(img_lowlight)
